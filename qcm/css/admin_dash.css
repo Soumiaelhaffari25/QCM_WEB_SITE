@@ -1,0 +1,62 @@
+/* css/admin_dash.css */
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f3e5f5;
+    margin: 0;
+    padding: 30px;
+  }
+  
+  h2 {
+    color: #880e4f;
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 20px;
+  }
+  
+  p {
+    color: #4a148c;
+    text-align: center;
+    font-size: 20px;
+    margin-bottom: 30px;
+  }
+  
+  .admin-dashboard {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  
+  button {
+    background-color: #f48fb1;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 18px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    width: 200px;
+    margin-bottom: 20px;
+    text-align: center;
+  }
+  
+  button:hover {
+    background-color: #ec407a;
+    transform: scale(1.05);
+  }
+  
+  a {
+    text-decoration: none;
+  }
+  
+  a:hover {
+    text-decoration: underline;
+  }
+  
+  p a {
+    color: #880e4f;
+    font-size: 18px;
+  }
+  

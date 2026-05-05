@@ -1,0 +1,97 @@
+/* css/login.css */
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #fce4ec, #f3e5f5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+  }
+  
+  .login-container {
+    background-color: #fff0f6;
+    padding: 30px 40px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    width: 360px;
+    text-align: center;
+  }
+  
+  .login-header h2 {
+    margin-bottom: 20px;
+    color: #c2185b;
+    font-size: 28px;
+  }
+  
+  .login-form {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+  }
+  
+  .login-form label {
+    margin-bottom: 5px;
+    font-weight: 500;
+    color: #6a1b9a;
+  }
+  
+  .login-form input,
+  .login-form select {
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #f8bbd0;
+    border-radius: 10px;
+    background-color: #fff;
+    font-size: 14px;
+    transition: all 0.3s ease;
+  }
+  
+  .login-form input:focus,
+  .login-form select:focus {
+    outline: none;
+    border-color: #ce93d8;
+    box-shadow: 0 0 5px #ce93d8;
+  }
+  
+  button {
+    background-color: #f48fb1;
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  button:hover {
+    background-color: #ec407a;
+  }
+  
+  .signup-link {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #6a1b9a;
+  }
+  
+  .signup-link a {
+    color: #d81b60;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  .signup-link a:hover {
+    text-decoration: underline;
+  }
+  
+  p[style="color:red"] {
+    color: #e53935 !important;
+    margin-bottom: 15px;
+    font-weight: bold;
+    background: #ffebee;
+    padding: 8px 10px;
+    border-radius: 10px;
+  }
+  
